@@ -3,15 +3,13 @@
 Meu nome é **Julio Nascimento** — Estudante de Engenharia de Software na UTFPR em Dois Vizinhos - PR
 
 🎓 **Cursando Engenharia de Software**  
-💻 Apaixonado por desenvolvimento web e tecnologia  
+💻 Trabalhando com C++ em sistemas embarcados
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante de **Engenharia de Software**, atualmente focado em aprender ferramentas de desenvolvimento web **HTML, CSS, JavaScript, React, Node**, criando projetos para aprimorar minhas habilidades no front-end.  
-Tenho grande interesse em **desenvolvimento web**, **boas práticas de código** e tudo que envolve a construção de interfaces modernas e responsivas.  
-
+Sou estudante de **Engenharia de Software**, atualmente atuando com sistemas embarcados, utilizando linguagens de programação como C++/QML, além de conhecimento em QWidget, utilizando o ambiente QT Creator
 ---
 
 ## 📫 Contato
